@@ -1,0 +1,4 @@
+method,validation_ok,test_ok,beats_rule,offline_ok
+OCR + правило,False,False,True,False
+CLIP,False,False,True,False
+VLM,False,False,True,False

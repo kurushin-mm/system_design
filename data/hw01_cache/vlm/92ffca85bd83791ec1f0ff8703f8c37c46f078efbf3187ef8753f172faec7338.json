@@ -1,0 +1,1 @@
+{"content": "{\"status\": \"mismatch\", \"reason\": \"Изображение показывает мясорубку другого бренда (AXION), а не Ротор.\"}", "model": "openai/gpt-4o-mini", "cost": 0.12288592827225, "in_tok": 8801, "out_tok": 33, "seconds": 2.6992925829981687}

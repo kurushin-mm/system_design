@@ -1,0 +1,1 @@
+{"content": "{\"status\": \"mismatch\", \"reason\": \"Изображение показывает микроволновую печь, а не мини-печь DELVENTO D4420.\"}", "model": "openai/gpt-4o-mini", "cost": 0.39142191263175, "in_tok": 25878, "out_tok": 37, "seconds": 3.439808458002517}

@@ -1,0 +1,1 @@
+{"content": "{\"status\": \"mismatch\", \"reason\": \"На изображении указана модель 'FOXWELD UNO PLASMA 50', а в карточке товара указана модель 'FOXWELD UNO PLASMA 60'.\"}", "model": "openai/gpt-4o-mini", "cost": 0.39314940318225, "in_tok": 25915, "out_tok": 52, "seconds": 3.57247704200563}

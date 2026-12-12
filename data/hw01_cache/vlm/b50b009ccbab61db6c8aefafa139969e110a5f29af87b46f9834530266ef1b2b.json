@@ -1,0 +1,1 @@
+{"content": "{\"status\": \"mismatch\", \"reason\": \"Название товара указывает на модель Peugeot 908 Le Mans, а на изображении представлена модель Peugeot 9x8.\"}", "model": "openai/gpt-4o-mini", "cost": 0.3936095291700001, "in_tok": 25937, "out_tok": 38, "seconds": 4.320757291003247}

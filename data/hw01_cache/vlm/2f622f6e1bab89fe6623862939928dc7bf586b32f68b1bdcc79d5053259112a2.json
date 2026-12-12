@@ -1,0 +1,1 @@
+{"content": "{\"status\": \"mismatch\", \"reason\": \"Длина на изображении 1100 мм, в карточке указана 1200 мм.\"}", "model": "openai/gpt-4o-mini", "cost": 0.39138962308875, "in_tok": 25890, "out_tok": 33, "seconds": 5.334287334000692}

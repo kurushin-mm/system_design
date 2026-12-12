@@ -1,0 +1,25 @@
+# Python 3.11
+# Общие зависимости для ДЗ №1 и №2.
+# Версии не закреплены: исходный requirements и pip freeze не предоставлены.
+# Сохраните ранее проверенные версии ДЗ №1, если они есть.
+pandas
+numpy
+scikit-learn
+Pillow
+ImageHash
+requests
+tqdm
+
+# Jupyter и визуализация
+jupyter
+ipykernel
+nbconvert
+matplotlib
+ipywidgets
+
+# ДЗ №1: OCR, CLIP, API
+easyocr
+torch
+torchvision
+sentence-transformers
+python-dotenv

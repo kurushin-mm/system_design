@@ -1,0 +1,1 @@
+{"content": "{\"status\": \"mismatch\", \"reason\": \"Бренд на изображении - Tommy Hilfiger, а в карточке указан Calvin Klein.\"}", "model": "openai/gpt-4o-mini", "cost": 0.3951029205337501, "in_tok": 26006, "out_tok": 33, "seconds": 3.0767014589946484}

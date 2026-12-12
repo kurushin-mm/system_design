@@ -1,0 +1,1 @@
+{"content": "{\"status\": \"mismatch\", \"reason\": \"Бренд на упаковке 'Акватекс', а в карточке указан 'DUFA'.\"}", "model": "openai/gpt-4o-mini", "cost": 0.3869740280835001, "in_tok": 25765, "out_tok": 34, "seconds": 3.4925517499941634}

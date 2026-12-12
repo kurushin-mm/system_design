@@ -1,0 +1,1 @@
+{"content": "{\"status\": \"mismatch\", \"reason\": \"Цвет футболки черный, а в карточке указан Dtfname20+\"}", "model": "openai/gpt-4o-mini", "cost": 0.5749960369725, "in_tok": 37345, "out_tok": 30, "seconds": 4.737398875004146}

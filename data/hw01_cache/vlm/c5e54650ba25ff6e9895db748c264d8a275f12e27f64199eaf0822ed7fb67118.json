@@ -1,0 +1,1 @@
+{"content": "{\"status\": \"mismatch\", \"reason\": \"На изображении весы бренда Amazfit, в карточке бренд не указан.\"}", "model": "openai/gpt-4o-mini", "cost": 0.38557750534875, "in_tok": 25728, "out_tok": 30, "seconds": 3.917139707991737}
