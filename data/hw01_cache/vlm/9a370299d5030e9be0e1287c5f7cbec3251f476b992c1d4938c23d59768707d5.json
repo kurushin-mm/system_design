@@ -1,0 +1,1 @@
+{"content": "{\"status\": \"mismatch\", \"reason\": \"Цвет товара на изображении — синий, в описании указан красный.\"}", "model": "google/gemini-3.1-flash-lite", "cost": 0.06036552912, "in_tok": 1470, "out_tok": 131, "seconds": 12.657183333009016, "reasoning_tokens": null, "finish_reason": "stop", "provider": "Google", "generation_id": "rai-1798102628-Okc9C1iLKTnjUsOPtxBY"}

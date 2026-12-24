@@ -1,0 +1,1 @@
+{"content": "{\"status\": \"mismatch\", \"reason\": \"На изображении представлен болт, а не электрический чайник.\"}", "model": "google/gemini-3.1-flash-lite", "cost": 0.06044580243000001, "in_tok": 1365, "out_tok": 149, "seconds": 5.868979459017282, "reasoning_tokens": null, "finish_reason": "stop", "provider": "Google", "generation_id": "rai-1798102757-QotOCuzfTFO0mFDuIkzd"}
