@@ -1,0 +1,278 @@
+{
+  "finished_at_utc": "2026-12-24T11:47:36.170012+00:00",
+  "device": "cuda:0",
+  "input": {
+    "split": "validation",
+    "cards": 50,
+    "manifest_sha256": "59b476d806babd4c57dd26a9d59f86c9165eecbaa8b76c9fba2a11bb6d8352b7",
+    "source_validation_sha256": "e5034775744859d079366d67d1339d528971f20fd221da84fa9e15be41c6e456"
+  },
+  "model_revisions": {
+    "sentence-transformers/clip-ViT-B-32": "327ab6726d33c0e22f920c83f2ff9e4bd38ca37f",
+    "sentence-transformers/clip-ViT-B-32-multilingual-v1": "58edf8cada9e398793dca955574a48cbb7f18be2"
+  },
+  "environment": {
+    "platform": "Linux-6.18.67+-x86_64-with-glibc2.39",
+    "python": "3.13.16",
+    "cpu_model": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "logical_cpus": 4,
+    "physical_cpus": 2,
+    "available_logical_cpus": 4,
+    "host_ram_mib": 32098.79296875,
+    "intraop_threads": 2,
+    "interop_threads": 1,
+    "float32_matmul_precision": "highest",
+    "cuda_runtime": "13.0",
+    "gpu": {
+      "torch_device": "cuda:0",
+      "visible_count": 1,
+      "cuda_visible_devices": "0",
+      "name": "Tesla T4",
+      "memory_mib": 14911.6875,
+      "compute_capability": [
+        7,
+        5
+      ],
+      "multiprocessors": 40,
+      "nvidia_smi_file": "clip_benchmark_t4_nvidia-smi.txt"
+    },
+    "packages": {
+      "torch": "2.11.0+cu130",
+      "torchvision": "0.26.0+cu130",
+      "sentence-transformers": "5.7.0",
+      "transformers": "5.20.2",
+      "huggingface-hub": "1.33.0",
+      "tokenizers": "0.23.3",
+      "safetensors": "0.8.0",
+      "Pillow": "13.0.0",
+      "numpy": "2.1.3",
+      "pandas": "2.3.3",
+      "psutil": "5.9.5"
+    }
+  },
+  "model_devices": {
+    "sentence-transformers/clip-ViT-B-32": {
+      "devices": [
+        "cuda:0"
+      ],
+      "parameter_dtypes": [
+        "torch.float32"
+      ],
+      "parameters": 151277313
+    },
+    "sentence-transformers/clip-ViT-B-32-multilingual-v1": {
+      "devices": [
+        "cuda:0"
+      ],
+      "parameter_dtypes": [
+        "torch.float32"
+      ],
+      "parameters": 135127296
+    }
+  },
+  "forward_inputs": {
+    "single": {
+      "sentence-transformers/clip-ViT-B-32": {
+        "pixel_values": {
+          "device": "cuda:0",
+          "dtype": "torch.float32",
+          "shape": [
+            1,
+            3,
+            224,
+            224
+          ]
+        }
+      },
+      "sentence-transformers/clip-ViT-B-32-multilingual-v1": {
+        "input_ids": {
+          "device": "cuda:0",
+          "dtype": "torch.int64",
+          "shape": [
+            1,
+            17
+          ]
+        },
+        "token_type_ids": {
+          "device": "cuda:0",
+          "dtype": "torch.int64",
+          "shape": [
+            1,
+            17
+          ]
+        },
+        "attention_mask": {
+          "device": "cuda:0",
+          "dtype": "torch.int64",
+          "shape": [
+            1,
+            17
+          ]
+        }
+      }
+    },
+    "batch": {
+      "sentence-transformers/clip-ViT-B-32": {
+        "pixel_values": {
+          "device": "cuda:0",
+          "dtype": "torch.float32",
+          "shape": [
+            16,
+            3,
+            224,
+            224
+          ]
+        }
+      },
+      "sentence-transformers/clip-ViT-B-32-multilingual-v1": {
+        "input_ids": {
+          "device": "cuda:0",
+          "dtype": "torch.int64",
+          "shape": [
+            16,
+            44
+          ]
+        },
+        "token_type_ids": {
+          "device": "cuda:0",
+          "dtype": "torch.int64",
+          "shape": [
+            16,
+            44
+          ]
+        },
+        "attention_mask": {
+          "device": "cuda:0",
+          "dtype": "torch.int64",
+          "shape": [
+            16,
+            44
+          ]
+        }
+      }
+    }
+  },
+  "protocol": {
+    "passes": 3,
+    "batch_size": 16,
+    "warmup_passes_per_mode": 1,
+    "rss_poll_seconds": 0.01,
+    "prediction_cache": false
+  },
+  "cold_start": {
+    "cuda_initialized_before_load": false,
+    "load": {
+      "wall_seconds": 1.929622692999999,
+      "rss_start_mib": 1154.71484375,
+      "rss_peak_sampled_mib": 1860.30078125,
+      "cuda_peak_allocated_mib": 1093.0673828125,
+      "cuda_peak_reserved_mib": 1162.0
+    },
+    "first_request": {
+      "wall_seconds": 4.408732719,
+      "rss_start_mib": 1333.38671875,
+      "rss_peak_sampled_mib": 1818.7578125,
+      "cuda_peak_allocated_mib": 1105.1103515625,
+      "cuda_peak_reserved_mib": 1166.0,
+      "sku": "594897533",
+      "latency_ms": 4408.722320999999,
+      "score": 0.2716025412082672,
+      "success": true,
+      "error": ""
+    },
+    "load_to_first_response_seconds": 6.338345013999998
+  },
+  "warmup": {
+    "single": {
+      "mode": "single",
+      "pass_id": 0,
+      "requests": 50,
+      "attempted": 50,
+      "successful": 50,
+      "success_rate": 1.0,
+      "wall_seconds": 2.1813088789999995,
+      "p50_request_ms": 31.93652900000643,
+      "p95_request_ms": 122.93720550001977,
+      "attempted_cards_per_sec": 22.922017363685804,
+      "successful_cards_per_sec": 22.922017363685804,
+      "rss_peak_sampled_mib": 2115.3515625,
+      "cuda_peak_allocated_mib": 1105.1103515625,
+      "cuda_peak_reserved_mib": 1226.0,
+      "failed_skus": []
+    },
+    "batch": {
+      "mode": "batch",
+      "pass_id": 0,
+      "requests": 4,
+      "attempted": 50,
+      "successful": 50,
+      "success_rate": 1.0,
+      "wall_seconds": 1.313327376000018,
+      "p50_request_ms": 368.95969900000125,
+      "p95_request_ms": 505.0331603999836,
+      "attempted_cards_per_sec": 38.0712386825319,
+      "successful_cards_per_sec": 38.0712386825319,
+      "rss_peak_sampled_mib": 2293.3828125,
+      "cuda_peak_allocated_mib": 1149.4111328125,
+      "cuda_peak_reserved_mib": 1226.0,
+      "failed_skus": []
+    }
+  },
+  "measured_phases": [
+    {
+      "wall_seconds": 1.9521611250000035,
+      "rss_start_mib": 2043.12109375,
+      "rss_peak_sampled_mib": 2120.08984375,
+      "cuda_peak_allocated_mib": 1105.1103515625,
+      "cuda_peak_reserved_mib": 1226.0,
+      "mode": "single",
+      "pass_id": 1
+    },
+    {
+      "wall_seconds": 1.339149434999996,
+      "rss_start_mib": 2030.00390625,
+      "rss_peak_sampled_mib": 2293.38671875,
+      "cuda_peak_allocated_mib": 1149.4111328125,
+      "cuda_peak_reserved_mib": 1226.0,
+      "mode": "batch",
+      "pass_id": 1
+    },
+    {
+      "wall_seconds": 1.258805295000002,
+      "rss_start_mib": 2043.125,
+      "rss_peak_sampled_mib": 2293.38671875,
+      "cuda_peak_allocated_mib": 1149.4111328125,
+      "cuda_peak_reserved_mib": 1226.0,
+      "mode": "batch",
+      "pass_id": 2
+    },
+    {
+      "wall_seconds": 1.8851293699999871,
+      "rss_start_mib": 2043.125,
+      "rss_peak_sampled_mib": 2120.76171875,
+      "cuda_peak_allocated_mib": 1105.1103515625,
+      "cuda_peak_reserved_mib": 1226.0,
+      "mode": "single",
+      "pass_id": 2
+    },
+    {
+      "wall_seconds": 2.01313423900001,
+      "rss_start_mib": 2031.453125,
+      "rss_peak_sampled_mib": 2120.76171875,
+      "cuda_peak_allocated_mib": 1105.1103515625,
+      "cuda_peak_reserved_mib": 1226.0,
+      "mode": "single",
+      "pass_id": 3
+    },
+    {
+      "wall_seconds": 1.3398175449999883,
+      "rss_start_mib": 2031.453125,
+      "rss_peak_sampled_mib": 2293.38671875,
+      "cuda_peak_allocated_mib": 1149.4111328125,
+      "cuda_peak_reserved_mib": 1226.0,
+      "mode": "batch",
+      "pass_id": 3
+    }
+  ],
+  "process_rss_high_water_mib": 2293.06640625
+}
