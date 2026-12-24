@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"match\", \"reason\": \"Изображение соответствует описанию товара: на корпусе виден бренд «Матрикс» (кириллическое написание бренда Matrix), инструмент визуально идентифицируется как ручной заклепочник с переставной головкой, цвет и форма соответствуют заявленным характеристикам.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.07106863712000001,
+  "in_tok": 1504,
+  "out_tok": 192,
+  "seconds": 5.212589542001297,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127982-ITst0bl0Hkh4sPeaz0Wc",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

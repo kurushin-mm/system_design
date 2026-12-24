@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"На изображении представлен электрический духовой шкаф бренда GEFEST, что полностью противоречит текстовому описанию товара (мягкая игрушка с пазлами бренда Milo Toys).\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06288075950000001,
+  "in_tok": 1372,
+  "out_tok": 163,
+  "seconds": 4.3246559170002,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127509-kb0hR3LGl4bbstMYJrTW",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

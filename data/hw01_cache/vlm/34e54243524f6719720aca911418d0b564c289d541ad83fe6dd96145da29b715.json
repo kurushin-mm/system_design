@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"match\", \"reason\": \"Изображение товара полностью соответствует текстовому описанию: на фото представлена черная женская майка бренда Laura Amuletti с приталенным силуэтом, что совпадает с заявленными характеристиками.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06775067364,
+  "in_tok": 1566,
+  "out_tok": 161,
+  "seconds": 6.513474999999744,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127893-b7dK80lQA0rseTqzKfYa",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

@@ -1,0 +1,89 @@
+{
+  "device": "cpu",
+  "gpu": null,
+  "packages": {
+    "torch": "2.15.0",
+    "torchvision": "0.29.2",
+    "sentence-transformers": "6.3.0",
+    "transformers": "5.27.1",
+    "huggingface-hub": "2.7.0",
+    "tokenizers": "0.23.3",
+    "safetensors": "0.8.0",
+    "Pillow": "13.0.0",
+    "numpy": "2.4.6",
+    "pandas": "3.1.1",
+    "psutil": "7.2.2"
+  },
+  "platform": "macOS-27.3-arm64-arm-64bit",
+  "cpu_model": "arm",
+  "input_manifest_sha256": "57c595dcc3b8fd8aa93dc28774de7ad07da2c914c2369a484bb9554626414cf4",
+  "source_control_sha256": "9beb562b679e2930c5d4ca3fcff07aad7866e97d0ece200de492b5ca74afe1bb",
+  "policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa",
+  "model_revisions": {
+    "sentence-transformers/clip-ViT-B-32": "327ab6726d33c0e22f920c83f2ff9e4bd38ca37f",
+    "sentence-transformers/clip-ViT-B-32-multilingual-v1": "58edf8cada9e398793dca955574a48cbb7f18be2"
+  },
+  "batch_size": 16,
+  "model_devices": {
+    "sentence-transformers/clip-ViT-B-32": {
+      "devices": [
+        "cpu"
+      ],
+      "parameter_dtypes": [
+        "torch.float32"
+      ],
+      "parameters": 151277313
+    },
+    "sentence-transformers/clip-ViT-B-32-multilingual-v1": {
+      "devices": [
+        "cpu"
+      ],
+      "parameter_dtypes": [
+        "torch.float32"
+      ],
+      "parameters": 135127296
+    }
+  },
+  "forward_inputs": {
+    "batch": {
+      "sentence-transformers/clip-ViT-B-32": {
+        "pixel_values": {
+          "device": "cpu",
+          "dtype": "torch.float32",
+          "shape": [
+            16,
+            3,
+            224,
+            224
+          ]
+        }
+      },
+      "sentence-transformers/clip-ViT-B-32-multilingual-v1": {
+        "input_ids": {
+          "device": "cpu",
+          "dtype": "torch.int64",
+          "shape": [
+            16,
+            83
+          ]
+        },
+        "token_type_ids": {
+          "device": "cpu",
+          "dtype": "torch.int64",
+          "shape": [
+            16,
+            83
+          ]
+        },
+        "attention_mask": {
+          "device": "cpu",
+          "dtype": "torch.int64",
+          "shape": [
+            16,
+            83
+          ]
+        }
+      }
+    }
+  }
+}

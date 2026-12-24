@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"В названии указана шина на 24 отверстия (ШНИ-6х9-24), на изображении представлена шина с 8 отверстиями.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06317509497,
+  "in_tok": 1389,
+  "out_tok": 162,
+  "seconds": 4.257840500000384,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127926-4eoV7jcbRAaZI91KmVUI",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

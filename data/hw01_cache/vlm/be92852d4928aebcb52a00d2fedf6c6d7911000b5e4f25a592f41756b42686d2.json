@@ -1,0 +1,13 @@
+{
+  "content": "```json\n{\"status\": \"match\", \"reason\": \"Визуальные характеристики (цвет никель, форма розетки квадрат, комплектация с WC-фиксатором) соответствуют текстовому описанию и названию товара.\"}\n```",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06895477329,
+  "in_tok": 1563,
+  "out_tok": 169,
+  "seconds": 14.125546791001398,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798128023-576bnqtQm8U9nvxxbngr",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

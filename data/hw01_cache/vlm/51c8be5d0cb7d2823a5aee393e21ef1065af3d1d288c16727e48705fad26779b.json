@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"В карточке товара указана обычная электрическая зубная щетка (с классической насадкой), тогда как на изображении представлена каповая (U-образная) электрическая зубная щетка, что является принципиально другим типом устройства.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06684090945999999,
+  "in_tok": 1436,
+  "out_tok": 177,
+  "seconds": 3.367552749999959,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127394-9FLykdvOab6S7dpANObU",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

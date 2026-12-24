@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"match\", \"reason\": \"Изображение соответствует типу запчасти (замок/фиксатор двери) для посудомоечных машин Whirlpool, заявленной в названии и характеристиках.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06389755476,
+  "in_tok": 1398,
+  "out_tok": 165,
+  "seconds": 3.4319283749991882,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127466-d3ZSpN2Bz3hhI2OmPLXj",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

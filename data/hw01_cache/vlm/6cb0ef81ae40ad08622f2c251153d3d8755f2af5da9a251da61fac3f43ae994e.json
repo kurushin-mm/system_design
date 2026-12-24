@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"В названии товара указано \\\"2 набора\\\", однако на изображении представлен только один комплект (ведерко, лопатка, две формочки).\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06328212605,
+  "in_tok": 1429,
+  "out_tok": 156,
+  "seconds": 4.979265165999095,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127549-aNCOh5ToQ6CcspPObmt1",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

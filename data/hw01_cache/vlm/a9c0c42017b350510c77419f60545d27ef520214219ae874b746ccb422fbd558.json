@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"match\", \"reason\": \"Изображение полностью соответствует названию: представлен трансформер, который превращается из робота в полицейский мотоцикл. На упаковке также указана соответствующая тематика.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06606493413,
+  "in_tok": 1383,
+  "out_tok": 181,
+  "seconds": 5.245333708000544,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127543-w5ger6CPKULjUhwoRkdz",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

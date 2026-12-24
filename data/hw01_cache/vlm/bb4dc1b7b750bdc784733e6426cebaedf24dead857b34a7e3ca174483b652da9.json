@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"В карточке товара указан цвет 'Черный', однако на изображении представлена прозрачная/бесцветная пленка.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06095420006000001,
+  "in_tok": 1426,
+  "out_tok": 142,
+  "seconds": 6.63709983300032,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127935-BdZiOhqlMMDdm4wF5acj",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

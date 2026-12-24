@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"На изображении книга автора Дадзай Осаму «Избранные произведения», а в карточке указана книга автора Дженова Лайза «Моя темная сторона».\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06750985371,
+  "in_tok": 1491,
+  "out_tok": 172,
+  "seconds": 4.519235917001424,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127735-2NpwJdaSbsM3QnTYCMgW",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

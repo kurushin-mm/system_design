@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"В карточке указан автор на обложке «Н.Непомнящий4197595594», однако на представленном изображении книги имя автора на обложке отсутствует.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06563680981,
+  "in_tok": 1391,
+  "out_tok": 177,
+  "seconds": 5.949700084000142,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127638-Vij8zYtoqRJTcYmNtqMk",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

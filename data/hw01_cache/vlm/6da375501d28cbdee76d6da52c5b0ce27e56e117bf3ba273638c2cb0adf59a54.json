@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"В карточке указан один цвет «Нежно-зеленый», однако на фото представлен набор из трусов трех разных цветов: голубого, белого и светло-зеленого.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06638602737,
+  "in_tok": 1515,
+  "out_tok": 161,
+  "seconds": 3.568713167000169,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127906-eZClPCjo9U3ZlA6EPdS2",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

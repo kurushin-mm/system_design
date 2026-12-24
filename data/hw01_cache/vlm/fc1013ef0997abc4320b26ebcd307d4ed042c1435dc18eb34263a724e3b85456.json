@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"match\", \"reason\": \"Название модели DE LUXE 5040.38Г совпадает с информацией на инфографике, цвет плиты черный, что соответствует названию, и визуально подтверждается изображением.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06298779058000001,
+  "in_tok": 1430,
+  "out_tok": 154,
+  "seconds": 4.564775625000038,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127469-gcKHnGIkVEgDsLuuSBVJ",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

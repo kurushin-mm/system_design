@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"match\", \"reason\": \"Визуальные данные на обложке книги (название «Голубая кровь», авторы «Виктория и Олег Угрюмовы», логотип издательства «Азбука», серия «Правила боя») полностью соответствуют текстовым данным в карточке товара.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06900828883,
+  "in_tok": 1493,
+  "out_tok": 181,
+  "seconds": 5.465484124999421,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127726-qKJG4b8byCV15KJdGLDb",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

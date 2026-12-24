@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"На изображении представлен смеситель для воды, тогда как в карточке товара заявлена электробритва.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.05988388926,
+  "in_tok": 1428,
+  "out_tok": 135,
+  "seconds": 4.774472540999341,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127411-TR2x1wfuy9xV7MbP5LRN",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

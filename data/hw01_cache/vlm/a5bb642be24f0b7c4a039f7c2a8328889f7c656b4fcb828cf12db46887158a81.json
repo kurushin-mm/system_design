@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"match\", \"reason\": \"Изображение соответствует описанию товара: рычаги подвески для радиоуправляемых моделей Haiboxing, черного цвета.\"}",
+  "model": "openai/gpt-4o-mini",
+  "cost": 0.122208087144,
+  "in_tok": 8778,
+  "out_tok": 41,
+  "seconds": 3.26398112500101,
+  "reasoning_tokens": 0,
+  "finish_reason": "stop",
+  "provider": "OpenAI",
+  "generation_id": "rai-1798128076-bjqLb8icTJp2rtm5I8fu",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"Изображение товара не соответствует описанию: вместо спортивных брюк на изображении представлена книга (учебное пособие) 'Тренажер по математике'.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.07176433914,
+  "in_tok": 1632,
+  "out_tok": 175,
+  "seconds": 14.542773624998517,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127823-3rYsYzRLsw71lwXUWLS2",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

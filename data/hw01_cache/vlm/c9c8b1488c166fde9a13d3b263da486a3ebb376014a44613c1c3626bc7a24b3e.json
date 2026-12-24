@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"match\", \"reason\": \"Название книги на обложке (\\\"Почему животные исчезают\\\") соответствует названию товара, автор (\\\"Аньес Вандевиль\\\") совпадает с указанным в атрибутах.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06544950542,
+  "in_tok": 1468,
+  "out_tok": 163,
+  "seconds": 3.691280499999266,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127732-KY5vWrnEATGBrcu18K05",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

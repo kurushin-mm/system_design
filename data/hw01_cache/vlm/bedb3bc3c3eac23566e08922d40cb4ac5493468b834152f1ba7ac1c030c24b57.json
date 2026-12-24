@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"На изображении указана совместимость только с моделью \\\"LYDSTO G2/R3\\\", в то время как в названии товара перечислен гораздо более широкий список совместимых устройств (Xiaomi, Lydsto R4, Proscenic M7 Pro/M7 max/M8 Pro, Kyvol Cy",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06932938207000001,
+  "in_tok": 1415,
+  "out_tok": 196,
+  "seconds": 8.806269583999892,
+  "reasoning_tokens": null,
+  "finish_reason": "length",
+  "provider": "Google",
+  "generation_id": "rai-1798127397-uM3AcKlSLUB8rDTXUAl0",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

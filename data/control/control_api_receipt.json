@@ -1,0 +1,443 @@
+{
+  "policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa",
+  "source_control_sha256": "9beb562b679e2930c5d4ca3fcff07aad7866e97d0ece200de492b5ca74afe1bb",
+  "approved_rub": 80.0,
+  "started_at_utc": "2026-12-24T15:49:47.775560+00:00",
+  "completed": {
+    "33b51b6789b9b5dd43cafb5361e2744b3c6d111922bde47192c24cd284388c9c": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06812528242
+    },
+    "51c8be5d0cb7d2823a5aee393e21ef1065af3d1d288c16727e48705fad26779b": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06684090945999999
+    },
+    "bedb3bc3c3eac23566e08922d40cb4ac5493468b834152f1ba7ac1c030c24b57": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06932938207000001
+    },
+    "172339ad7f5281bfba79b4cc3ae83fdf04a81724bbf697373b1fe0ee7be27c53": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06288075950000001
+    },
+    "187947c36b783c5e00328073693d552de0dea113f55a5e0ff24ffea1ef3e82a2": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.05988388926
+    },
+    "7ce25464d879a5893cc820428459bdf26e2ab3aeda8cdb7c812b3d93dbac891e": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06280048619
+    },
+    "2d61308b15b327c43b2b6b490b7cb25af481240ba9c944a05057d37ce8b06cf6": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06205126863
+    },
+    "d08351240fd9d7a65b7cbada4d436a6a6cfabb5f3ebab7fbc464f3e7a86af64c": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06060634905
+    },
+    "2b926148884b59bbffe8b83b181be6fc9c8a95b7c66071539ac22821d5525687": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06566356758000001
+    },
+    "bdf71a93cb92af362d0b6eb330c77c8bf6e51581067f9a370c01600cd7fb5d3e": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06293427504
+    },
+    "daac9643d2449773b556d59b1c68bc352749411a84be91431a1d8c1d5cb198ee": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06539598988
+    },
+    "cc288291443df31f7472a35b1952a5bedeeec1179c09fd1b5bd3c59e81001037": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06523544326
+    },
+    "8e7dd4254c114111b6425175a994d7edec186d22a75de3bac2fdbe7492725f56": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06673387838
+    },
+    "8128565601e2ff4ba6a1682a0bba1fba708d393c1c31c8e850587967ee3cd28a": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06255966626
+    },
+    "1e0d692a054b4385ce315e18ae2630a3f3c0d2bf7fad2b3bb6f90408c61b4156": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06197099532
+    },
+    "e5e478b1ece6e618728861387c49a2a80fdbb38c875b227151208a7b1a53b8dd": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06389755476
+    },
+    "fc1013ef0997abc4320b26ebcd307d4ed042c1435dc18eb34263a724e3b85456": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06298779058000001
+    },
+    "85d0581996a0e1e6bfd45530541c018dbab60c2efb7aa31bd60349a49e47d50d": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06742958040000001
+    },
+    "72cc2e7f998cbe61c7248a8c17daa72e5f42a60909c254dfb5a04dcaac365e52": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06796473580000001
+    },
+    "677275f9fb755cca0c03094f8b96d50492f4c92135129a6e668dcf1be03a3d41": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06510165440999999
+    },
+    "1dda81e100db66a91d6b2417cc825919fb606b621bc52d1f364c7a8b7be8bbc5": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.07077430165000001
+    },
+    "f3717f57853333217942c3fc7ae2428e8c8b1de38a83bdaf69fbb5e10265eb29": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06855340674
+    },
+    "1e8c03038982c79b29422a6882cbc93fdea7f02cc9ece9d540c754069c3c13cc": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06381728145
+    },
+    "f5df395a3e7fe9b81ff37e3914e873aae0f04295114d0acf0bfed7e5d9a8ec16": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06804500911
+    },
+    "2392bb030868e6585c760eb6966393503e8ecc137a12375e3bcbdb8cfc38a6a3": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06288075950000001
+    },
+    "6c375fc2139543af5931279dfc8b837981251ba3ed017255b1c596aeaf2e9946": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06467353009
+    },
+    "a3119d46bc2d0f56501f39adb966f326da54b467d973236ed52d1edc34bfe8c5": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06298779058000001
+    },
+    "b286be1b56180f9a89dfd65728ece36ca2636436d83a0bfd426a1ed95db912b2": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06710848716
+    },
+    "edbf3569cfeca2d9358551d8048da98868c79f331989fb09020223c40a1cd3c5": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06250615072
+    },
+    "8261543a93be5c14e8bebe1ac9eac45b9d165065d9e8d3f5ffc164d50d7b4635": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.07013211517000001
+    },
+    "57a0bf23ecfa67dd985d9237ca53a7fc5ddeb4dbbad7af2cb2668e8a90f96eac": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06293427504
+    },
+    "a9c0c42017b350510c77419f60545d27ef520214219ae874b746ccb422fbd558": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06606493413
+    },
+    "6cb0ef81ae40ad08622f2c251153d3d8755f2af5da9a251da61fac3f43ae994e": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06328212605
+    },
+    "0c76c9b79a519e79299c11b6d2cdf3478cfce56e82d8e4ebac725afa9d8307b5": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06665360507000001
+    },
+    "9efef188a749b1cee4462c1b78b9278c20812d5b49091846865a362eb1811bef": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06333564159
+    },
+    "e8d40619be466e02e3257af9a8706ae42f1e09d0fb9dea0d160014cb40c8936b": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.05988388926
+    },
+    "9a8c89cdd0fc46b0e47c7414f1bde81657b430b4647512d1704f3b28e62bc9f4": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06820555573
+    },
+    "eb264dcd832f142a5155030bbc900bcd03e63a422fcc77976d20a1894ef9176e": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.08150416742
+    },
+    "053bf792f923f95a05e73223f6f796f6f952993223e072f07f1754d63b01c9d3": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06288075950000001
+    },
+    "d0e8ec37fca20540ea405629f692c62e9c04442ed66f369e43777efdd4d2c316": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06443271016
+    },
+    "e0c73cf9d50724a74404f1e53190b7759e6666990271dd65fe621d35924d4607": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06734930709
+    },
+    "e0670a5eaaac393a35820ce2f3ed6e79c31fbcbe75ad6999cd5f39f2a5546bcc": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06606493413
+    },
+    "904693fe7e88bc7d52ebb9602865c1ed89e6fb7061144381968c6216a4faa01b": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06563680981
+    },
+    "1881f29e804ccda230bcff47e9b96de0ee942f855309c5e297c8027376b091cd": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06167665985000001
+    },
+    "31a4f0dbacec702b2dc8fce2230c9640b445abddc4f1de00920085c859e2cea0": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06587762974000001
+    },
+    "1055efacbab531f650c687e3a29a2d42e732cefd7078496a5d7f2b10d25d938b": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06606493413
+    },
+    "3f221040d6dbb2ea43b6216313909e7ba15a8c8f02f86738ee0768c788ca3084": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06863368005
+    },
+    "5a1e458eeb88ae81c8e10b83eb1348f55f09208afbf4940a42464025e01f7682": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.07184461245
+    },
+    "0ef64a6098025b3496d5872d2d07ef1f79d51fbc681a5331a1f47b8657ee37c2": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.07125594151
+    },
+    "344550212ac2df86db2b04cbbb91d454815ce1d8265911b4cc2c2c88b2df0ec6": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.07216570569000001
+    },
+    "a63ad78fae220fcf8509b8a225f6d722c2f17f1af6b4acc3d463ba0cdd41fa33": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06900828883
+    },
+    "c9c8b1488c166fde9a13d3b263da486a3ebb376014a44613c1c3626bc7a24b3e": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06544950542
+    },
+    "f96f9467963442f503ebfc1d8da71dacb330cc1be5a4aa0c0be322326a5bfcfb": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06750985371
+    },
+    "9c27445edd93f96a277f1096abd007163773f125fdc7def9d173548f649b75ef": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06199775309
+    },
+    "fd77ada595fd143716b34fd60b45c0366f428956e987eef54bd744ab61a350b6": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06935613984000001
+    },
+    "4c357d8479a9c4aa076d93be93b7f0002234f3ee02511d7e64ea5120aa48bb9e": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06258642403
+    },
+    "47dc3f51330e7d58c51ff4eff61c2a766eb75ac53ef18435889f4ea56f4b22cb": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06721551824
+    },
+    "8543663e0e4e5f0ad05b063ccb1d29b725432c2072fa779484f70fe1e4f8a648": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06927586653
+    },
+    "04ae2ab805515934d8d185212ef6e3a19a52c9b4e418d23216d6586e27d29233": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06820555573
+    },
+    "2812afc01b75aa4eb7b38cd3eb49ceba311e4f6327d1012d2a7960432ca5b0ca": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06898153106
+    },
+    "7cb1f4e1a3360c958069adc37f900b0ad543884f2c3cce8919a76765047f219e": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06906180437
+    },
+    "7c0a69488e9a747300db07cf72b7c8ea7772c533b8b6abb74a9c73275833aae1": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06306806389
+    },
+    "7eb30bca63cbdc99ee0406b52ae33076bf006a95aa3572555f5d0330a823b756": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06981102193000001
+    },
+    "e6781e3e7d475dce33ca0c82fc1c7ba3c3de548ee22af35a162adcee220bebad": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.0655565365
+    },
+    "f401dea17a56d99f5995434ec09f69347570c7e31d798218300b82b28e87a180": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.064218648
+    },
+    "26db3a614673d4d7e663bb71997b086ff191eb6d44c2218489a42a8010c2b859": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.07176433914
+    },
+    "db4a5498d9fa4e0bafb10fa6cb76f06b7119eae05ab050d693d1adae4bb034cc": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.0706405128
+    },
+    "2a6e9747b43732bbacecca17ce6a680365e00f32d3925da789d2710ad102901d": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06871395336
+    },
+    "3927e39cda96a0624f0fcf967f7e838730e54a1ddb118bfae96fc360e4afd1a0": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06700145608
+    },
+    "a4584704e21769bde40b0757a22e5c8b9b729c5b836a5b6adbafd9cf61c04756": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.07200515906999999
+    },
+    "09cd79af90c4f4f81346c0f3dd16f2cd8697744244ccc300a5b9c68d208c9bf6": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06344267267
+    },
+    "467a7eada70932944b8bb57e071bf0e6b23f07e24263414773e9fc3b8f146bd9": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06119501999000001
+    },
+    "64c02c6238d7adbe9e2647830522a7803e3e91e6964ff443252a50f0adc3b427": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06697469831
+    },
+    "68a8eb66289d6f7b67b0fd634a686030907d49aad53d8eefdd48ade15c66aef5": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.07334304757
+    },
+    "34e54243524f6719720aca911418d0b564c289d541ad83fe6dd96145da29b715": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06775067364
+    },
+    "6f3a8b231f5c104a8634ede5ae91fd4e1b0830c81b7a1462a798d4c61ee7dc11": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06253290849
+    },
+    "6da375501d28cbdee76d6da52c5b0ce27e56e117bf3ba273638c2cb0adf59a54": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06638602737
+    },
+    "ae24f1dc61d55f75aebbf791f99af01cf2018c9a952e106bee9745f5ac658b1a": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06705497162
+    },
+    "45fcdb784950fa450c9c249647529df1581ef34ba8ec76948911425af52f0632": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06574384089
+    },
+    "2c48a3047bc3cb5cb9b2eaa3c663ef306ee25012d6711696bba442036b7bc3f4": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06670712061
+    },
+    "bb77d197768ea02c92bfb93cc317e56c7679adbca43626ca36326cc59fb43a7c": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06317509497
+    },
+    "34fb2892aba9d62828f65fba84fc80fffcf312ac43059df88bbafd39ac18f202": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06938289761
+    },
+    "bb4dc1b7b750bdc784733e6426cebaedf24dead857b34a7e3ca174483b652da9": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06095420006000001
+    },
+    "6b41dfed0aaf5233822cf4f8b970bf1ed33effbef7d9552b65c0b8baba176103": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06924910876
+    },
+    "c2bf2509e7d97ed153101af433c6c625a42ec175aa5db33b74cd45feb88112ae": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06114150445000001
+    },
+    "5bf71a26b8baada242439d3f55e21396439f3468b45eba246593ccc9cd31c430": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06263993957000001
+    },
+    "9526bb1a69cde97dd16d89eb86404a49f2ce08531ec12ce81c95e9e912f51d66": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06317509497
+    },
+    "ea0cbd34ab93d1974c58eab6250032a9bafc0ae0cfb197ac5fb27fe3ed7447d0": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06705497162
+    },
+    "70390b9f699a0eb844a72d8732336f35ad7703d7db4364b87a1994e125197206": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.07106863712000001
+    },
+    "e3adc1921f959ab750b94b11637a9faa614e4063c4ba49c1ac6c126ed4822c31": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.07034617733
+    },
+    "88df6dc36d48b32e09136af8a6dafaca96b883c8057cd17bc1e40d92d3b28f1d": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06817879796
+    },
+    "9021c57922532021ddb4466a2ca60daee8ccd8eb1fb05542d97f517dcb0667e6": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06633251183
+    },
+    "75daf3bcfb558fe8f84a053da66c6f37a25c772c3fe6f559be697295fd941f30": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06938289761
+    },
+    "f7559f27d59b6f011127183fbec30179f34e8126fab68e9c1ef6e2238c811ce4": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06740282263
+    },
+    "6c41cb8d8331b65903af8fb3f53b1dae251d5f5928d56bd7a0d87d1c0a640b3d": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06590438751
+    },
+    "be92852d4928aebcb52a00d2fedf6c6d7911000b5e4f25a592f41756b42686d2": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06895477329
+    },
+    "1a55810bc06cb57387e9ddb339b9cc5335d275484383a251b01d06f1d49a5205": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06357646152
+    },
+    "aba3f81ba67e25356a9ce9ff04c69d57769b77667d48ffb6235f4c18b6e4f623": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.06569032535000001
+    },
+    "3a34ef2af4c8d67c5ef9d91478fa897b521825d25e72c6df6efd39764ad1ee0e": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.07074754388
+    },
+    "c158186ca1b3c37da984fa7d2090ee10d17c6c09aacb4b863e03bf2f27f94a02": {
+      "model": "google/gemini-3.1-flash-lite",
+      "cost": 0.0644862257
+    },
+    "cf3577f758250519a14e1806db9c3d498cdd964150906ce212d86598a3320b23": {
+      "model": "openai/gpt-4o-mini",
+      "cost": 0.4173409386900001
+    },
+    "cc9edf7e69fd20721cd5f0a45dc1801687a944e7b80788b2372ecf9e6e3442ac": {
+      "model": "openai/gpt-4o-mini",
+      "cost": 0.386026320459
+    },
+    "9afd52a3476c99e585a90025cef0bd481d752b1002219acb1602636dec7b003d": {
+      "model": "openai/gpt-4o-mini",
+      "cost": 0.38539216131
+    },
+    "67bf76df50f077d950d62cd3141750408ad108765c34ee65d058cd0d34b0c078": {
+      "model": "openai/gpt-4o-mini",
+      "cost": 0.212652025521
+    },
+    "a5bb642be24f0b7c4a039f7c2a8328889f7c656b4fcb828cf12db46887158a81": {
+      "model": "openai/gpt-4o-mini",
+      "cost": 0.122208087144
+    },
+    "be0a2575aba276472c4f86e77164f8de3f3ed3d4bd738e98e4de780343cbc086": {
+      "model": "openai/gpt-4o-mini",
+      "cost": 0.567901558926
+    },
+    "28213428c162de4b53d5b80cffee411b0d51f38d93e8dd684ad29ea795475303": {
+      "model": "openai/gpt-4o-mini",
+      "cost": 0.209577557748
+    },
+    "b2765f531115fd36f8726e27d5e61cbecda10abcea1cf263a0c12939d178d57f": {
+      "model": "openai/gpt-4o-mini",
+      "cost": 0.38876364033
+    }
+  },
+  "pending": null,
+  "finished_at_utc": "2026-12-24T16:01:53.578130+00:00",
+  "spent_rub": 9.318885745468
+}

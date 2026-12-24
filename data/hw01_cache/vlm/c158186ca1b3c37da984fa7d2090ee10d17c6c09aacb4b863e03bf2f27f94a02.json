@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"Цвет рукояток на изображении синий, тогда как в характеристиках и названии указан красный цвет.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.0644862257,
+  "in_tok": 1450,
+  "out_tok": 160,
+  "seconds": 6.190674666999257,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798128056-SAeuFG3zW0o21gBr6Ybt",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

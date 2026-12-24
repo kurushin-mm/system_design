@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"match\", \"reason\": \"Изображение товара соответствует его текстовому описанию: на инфографике указаны верные характеристики (16 BAR, 1\\\"-3/4\\\"-1/8\\\"), материал визуально соответствует латуни, товар идентифицирован как обратный клапан для компрессора.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06817879796,
+  "in_tok": 1468,
+  "out_tok": 180,
+  "seconds": 8.887396416999763,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127992-ciBSGQsMOjUuL6nlSnXD",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"match\", \"reason\": \"Изображение полностью соответствует обложке книги: название и имена авторов на обложке совпадают с данными в карточке товара.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06258642403,
+  "in_tok": 1511,
+  "out_tok": 138,
+  "seconds": 4.570204833000389,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127749-DJ8JO0vgsYIIWoi826c4",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

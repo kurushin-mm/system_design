@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"match\", \"reason\": \"Изображение соответствует описанию: рюкзак синего цвета с тематикой мотоциклов, видимые характеристики (цвет, тип, наличие бокового кармана) согласуются с",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.07077430165000001,
+  "in_tok": 1469,
+  "out_tok": 196,
+  "seconds": 3.5803478329999052,
+  "reasoning_tokens": null,
+  "finish_reason": "length",
+  "provider": "Google",
+  "generation_id": "rai-1798127492-DxMISUMaXywhDgwsLpzS",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

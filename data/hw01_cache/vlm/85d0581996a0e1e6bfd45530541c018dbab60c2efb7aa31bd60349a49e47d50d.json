@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"match\", \"reason\": \"Изображение соответствует названию товара. Пылесос многофункциональный (насадки для всасывания и выдувания видны на фото), цвет товара указан на инфографике как 'Синьчжу зеленый',",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06742958040000001,
+  "in_tok": 1344,
+  "out_tok": 196,
+  "seconds": 7.924197333000848,
+  "reasoning_tokens": null,
+  "finish_reason": "length",
+  "provider": "Google",
+  "generation_id": "rai-1798127474-g8jBHVejQNWgjiHMFXil",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

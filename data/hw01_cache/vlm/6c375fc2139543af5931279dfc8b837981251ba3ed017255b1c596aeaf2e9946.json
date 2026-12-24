@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"На изображении представлена электробритва, в то время как в описании карточки указана игрушка-антистресс (Музыкальный Попит).\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06467353009,
+  "in_tok": 1475,
+  "out_tok": 157,
+  "seconds": 3.893148166998799,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127514-fCYJ99Mgo8FlMQWBLwvS",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

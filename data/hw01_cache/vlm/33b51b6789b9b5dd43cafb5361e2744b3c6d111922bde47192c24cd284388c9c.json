@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"match\", \"reason\": \"Изображение товара полностью соответствует текстовым данным: на фото представлены 4 черные регулируемые ножки с болтом М8, совместимые с указанными брендами холодильников (Атлант, Индезит и др.), что отражено в инфографике.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06812528242,
+  "in_tok": 1406,
+  "out_tok": 190,
+  "seconds": 4.199327333999463,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127390-Cw9qaxp7q71NlFUT0QK1",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

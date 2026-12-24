@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"Бренд на товаре (иероглифы KS) не совпадает с указанным названием, а модель в карточке (XH863dc0dc4bb7) является бессвязным набором",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06796473580000001,
+  "in_tok": 1364,
+  "out_tok": 196,
+  "seconds": 4.575958166000419,
+  "reasoning_tokens": null,
+  "finish_reason": "length",
+  "provider": "Google",
+  "generation_id": "rai-1798127482-gjj4KmYDt6cEli3Nisez",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

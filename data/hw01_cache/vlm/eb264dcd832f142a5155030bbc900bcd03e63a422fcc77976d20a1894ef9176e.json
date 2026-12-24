@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"match\", \"reason\": \"Изображение соответствует названию и описанию: представлена коляска 2 в 1 бренда Peppy (логотип виден на люльке и раме), модель Monaco, цвет текстиля соответствует заявленному GP Antrazit (графитовый), рама также соответствует описанию (графит).\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.08150416742,
+  "in_tok": 1960,
+  "out_tok": 181,
+  "seconds": 11.528167166999992,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127574-BDMGjZYbR86Dlz0lHYG3",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

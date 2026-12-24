@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"Изображение товара полностью не соответствует текстовым данным. На картинке представлена мягкая игрушка-пазл, а в описании — учебное пособие 'Математика. 5 класс'.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06606493413,
+  "in_tok": 1497,
+  "out_tok": 162,
+  "seconds": 4.923775624998598,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127666-DKdwXVEiaJ3AbsIJdJLw",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

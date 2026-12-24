@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"В названии товара указано 'QuickBooks 2020', однако на изображении обложки отчетливо написано 'QuickBooks 2019'.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06167665985000001,
+  "in_tok": 1399,
+  "out_tok": 151,
+  "seconds": 3.978839583000081,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127644-ArJ5ee6Ww74Zls479VmK",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

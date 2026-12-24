@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"match\", \"reason\": \"Изображение соответствует описанию: на модели бюстгальтер зеленого цвета, что совпадает с указанным цветом 'Green / various (4666)' и категорией товара.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06705497162,
+  "in_tok": 1510,
+  "out_tok": 166,
+  "seconds": 7.762162749999334,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127910-alahvtk1tDM0WZRwinsb",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

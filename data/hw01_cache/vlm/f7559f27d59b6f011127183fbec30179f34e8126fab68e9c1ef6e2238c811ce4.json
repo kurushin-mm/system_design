@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"match\", \"reason\": \"На изображении представлен ТЭН патронного типа, характеристики (9,7x63 мм, 220V 400W) и бренд (RAAL) на инфографике полностью соответствуют текстовому описанию товара.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06740282263,
+  "in_tok": 1433,
+  "out_tok": 181,
+  "seconds": 5.102452290999281,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798128011-OMK02VJtUAotanKRWd43",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"В названии товара указано 'Детский электрокар' (автомобиль), однако на изображении представлен комплект запчастей для него (блок управления и пульт), что соответствует категории 'Аксессуары', но противоречит названию товара.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06665360507000001,
+  "in_tok": 1471,
+  "out_tok": 170,
+  "seconds": 3.5716176250007265,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127554-WAX3nu0daGpGRPUKcQlo",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

@@ -1,0 +1,13 @@
+{
+  "content": "```json\n{\"status\": \"mismatch\", \"reason\": \"В карточке указан цвет «Синий», однако на фотографии боди красного цвета.\"}\n```",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.0655565365,
+  "in_tok": 1514,
+  "out_tok": 156,
+  "seconds": 8.34263162500065,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127810-t6jKDlWykzXagJk7sGtb",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

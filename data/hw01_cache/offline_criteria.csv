@@ -1,4 +1,6 @@
-method,validation_ok,test_ok,beats_rule,offline_ok
-OCR + правило,False,False,True,False
-CLIP,False,False,True,False
-VLM,False,False,True,False
+method,validation_ok,test_ok,beats_rule,offline_ok,bounds_confirmed
+OCR + правило,False,False,True,False,False
+CLIP,False,False,True,False,False
+GPT-4o-mini,True,False,True,False,False
+GPT-5.4 Mini,False,,,False,
+Gemini,True,True,True,True,False

@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"match\", \"reason\": \"Изображение соответствует описанию товара: сменный мешок для робота-пылесоса, указано количество и совместимые модели.\"}",
+  "model": "openai/gpt-4o-mini",
+  "cost": 0.4173409386900001,
+  "in_tok": 25839,
+  "out_tok": 39,
+  "seconds": 3.8843707089999953,
+  "reasoning_tokens": 0,
+  "finish_reason": "stop",
+  "provider": "OpenAI",
+  "generation_id": "rai-1798128061-NUNP6OZWA8lCASWvkYZ2",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

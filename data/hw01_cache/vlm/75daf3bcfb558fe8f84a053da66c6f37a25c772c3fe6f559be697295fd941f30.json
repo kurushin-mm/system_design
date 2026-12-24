@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"match\", \"reason\": \"Изображение соответствует описанию: на молотке видна маркировка бренда 'STAYER', серии 'HERCULES', материала рукоятки 'FIBERGLASS' и веса '600g'. Тип молотка соответствует кровельному.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06938289761,
+  "in_tok": 1447,
+  "out_tok": 191,
+  "seconds": 4.493130667000514,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798128006-NbnudXtFJsjU96WvIovK",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

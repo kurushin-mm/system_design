@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"В названии указан триммер P1, но на изображении товар с подписью \\\"Триммер 4в1\\\", что указывает на другую комплектацию или модель.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06510165440999999,
+  "in_tok": 1401,
+  "out_tok": 172,
+  "seconds": 5.398649708000448,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127486-9j0gx3RFkOG2I69q5xVy",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"На изображении представлен газовый паяльник (набор инструментов Dremel), в то время как в описании указан электрический паяльник с нихромовым нагревателем. Также на фото набор из нескольких предметов, а в описании указан 1 предмет.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06938289761,
+  "in_tok": 1507,
+  "out_tok": 181,
+  "seconds": 4.594308833000468,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127930-X0FgKr64LxlgKxdOaOQu",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

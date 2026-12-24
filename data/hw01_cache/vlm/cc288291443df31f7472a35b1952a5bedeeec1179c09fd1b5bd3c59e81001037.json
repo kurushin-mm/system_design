@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"match\", \"reason\": \"Изображение соответствует типу товара (тестораскаточная машина), визуальные характеристики соответствуют профессиональному оборудованию данной категории и серии (YM). На фото представлен промышленный аппарат для раскатки теста.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06523544326,
+  "in_tok": 1370,
+  "out_tok": 178,
+  "seconds": 3.514163792000545,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127448-nNaIlItIMIDxODSzpm6F",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"В названии указаны размеры 38x64 см, тогда как на инфографике на самом изображении указаны размеры 38x65 см.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.05988388926,
+  "in_tok": 1314,
+  "out_tok": 154,
+  "seconds": 4.901190583001153,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127564-2FfOGN4WLJsnGsIIvG1A",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

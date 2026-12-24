@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"match\", \"reason\": \"Название книги и авторы совпадают с данными карточки товара.\"}",
+  "model": "openai/gpt-4o-mini",
+  "cost": 0.209577557748,
+  "in_tok": 14494,
+  "out_tok": 25,
+  "seconds": 2.243256042000212,
+  "reasoning_tokens": 0,
+  "finish_reason": "stop",
+  "provider": "OpenAI",
+  "generation_id": "rai-1798128107-HP7PFgNtX4lLOfKorXZI",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

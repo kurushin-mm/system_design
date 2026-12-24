@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"Книга на изображении не соответствует названию и автору, указанным в карточке товара.\"}",
+  "model": "openai/gpt-4o-mini",
+  "cost": 0.567901558926,
+  "in_tok": 37207,
+  "out_tok": 32,
+  "seconds": 27.23084374999962,
+  "reasoning_tokens": 0,
+  "finish_reason": "stop",
+  "provider": "OpenAI",
+  "generation_id": "rai-1798128080-8GM7kEAYaR0EF6IgL79a",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

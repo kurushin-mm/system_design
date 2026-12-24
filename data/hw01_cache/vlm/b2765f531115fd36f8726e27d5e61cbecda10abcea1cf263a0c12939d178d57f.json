@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"match\", \"reason\": \"Изображение соответствует названию, бренду и категории товара. Видны характеристики, такие как тип питания и диаметр диска.\"}",
+  "model": "openai/gpt-4o-mini",
+  "cost": 0.38876364033,
+  "in_tok": 25870,
+  "out_tok": 38,
+  "seconds": 4.191058583000995,
+  "reasoning_tokens": 0,
+  "finish_reason": "stop",
+  "provider": "OpenAI",
+  "generation_id": "rai-1798128109-2Y7rZE5DRju9iPmfkicw",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

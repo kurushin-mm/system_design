@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"В названии товара указана мощность 1100 Вт, в то время как на инфографике на изображении указано 1000 W.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06633251183,
+  "in_tok": 1543,
+  "out_tok": 156,
+  "seconds": 5.614395084001444,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798128001-gpodAO76Q9Ih5qN07GWl",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

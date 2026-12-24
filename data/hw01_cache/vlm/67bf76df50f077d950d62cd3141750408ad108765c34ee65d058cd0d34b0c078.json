@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"Цвет рюкзака на изображении не соответствует заявленному синему цвету, а также присутствует изображение мотоциклов, что не указано в характеристиках.\"}",
+  "model": "openai/gpt-4o-mini",
+  "cost": 0.212652025521,
+  "in_tok": 14537,
+  "out_tok": 51,
+  "seconds": 3.4349375410001812,
+  "reasoning_tokens": 0,
+  "finish_reason": "stop",
+  "provider": "OpenAI",
+  "generation_id": "rai-1798128073-CDr1yyEco9TKw1kAauzN",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"В атрибутах указано значение 'Рисунок: Однотонный', однако на изображении четко виден бюстгальтер с кружевными вставками, что противоречит заявленной характеристике.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06344267267,
+  "in_tok": 1477,
+  "out_tok": 149,
+  "seconds": 5.660105875000227,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127869-gHNlSqg5CrxbNeRC5ugZ",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

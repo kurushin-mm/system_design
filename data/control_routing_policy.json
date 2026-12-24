@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "frozen_at_utc": "2026-12-24T15:41:08.446283+00:00",
+  "selection_split": "validation",
+  "validation_sha256": {
+    "val_generated.pkl": "e5034775744859d079366d67d1339d528971f20fd221da84fa9e15be41c6e456",
+    "vlm_validation.csv": "74ee8be3851e2e805e2c7e7adab15146fdec15516fbcbbbbf9973022510bafcd",
+    "vlm_validation_gemini-3.1-flash-lite.csv": "2f69ee4ab999a3124cbf29af394fa064f3613f0e0283879ad96636f6b484c031"
+  },
+  "clip": {
+    "lower": 0.21594560146331787,
+    "upper": null,
+    "batch_size": 16,
+    "precision": "float32",
+    "models": {
+      "sentence-transformers/clip-ViT-B-32": "327ab6726d33c0e22f920c83f2ff9e4bd38ca37f",
+      "sentence-transformers/clip-ViT-B-32-multilingual-v1": "58edf8cada9e398793dca955574a48cbb7f18be2"
+    },
+    "below_lower": "human",
+    "at_or_above_lower": "gemini",
+    "invalid_score": "human"
+  },
+  "vlm": {
+    "primary": "google/gemini-3.1-flash-lite",
+    "second": "openai/gpt-4o-mini",
+    "model_options": {
+      "google/gemini-3.1-flash-lite": {
+        "reasoning": {
+          "effort": "minimal"
+        }
+      },
+      "openai/gpt-4o-mini": {
+        "temperature": 0
+      }
+    },
+    "system_sha256": "7e379deb3b3848a047e2bc960bd468d9eed9a537c33470fa541746965b54b4b7",
+    "request_ast_sha256": {
+      "image_uri": "789299a95f2d2f741364439b0bc6d18d83e524e9d0342bfdf9d513c9429f0daf",
+      "vlm_request_body": "515128947fdf4a4a81d138ea7134a69aac4b4a2f751bde037c7bf74a45fdfd2e"
+    },
+    "approve": "match",
+    "escalate": [
+      "uncertain",
+      "invalid+length"
+    ],
+    "api_error": "human",
+    "other": "human"
+  },
+  "quality": {
+    "min_recall": 0.95,
+    "max_bad_auto": 0.005,
+    "prevalences": [
+      0.01,
+      0.05,
+      0.1
+    ]
+  }
+}

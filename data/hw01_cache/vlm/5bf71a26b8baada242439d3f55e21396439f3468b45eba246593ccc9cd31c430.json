@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"Название товара заявляет 'Регулируемая дверная петля пружинного доводчика', тогда как на изображении представлены женские брюки.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06263993957000001,
+  "in_tok": 1333,
+  "out_tok": 168,
+  "seconds": 4.570708833000026,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127965-Xy0zXUy6GNVT7nca2XQo",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

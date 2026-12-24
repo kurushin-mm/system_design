@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"Изображение не соответствует описанию товара: на обложке книги указано название «Мцхетъ и его соборъ. Свети-Цховели», а в карточке товара заявлена книга «5-11 класс",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.07125594151,
+  "in_tok": 1487,
+  "out_tok": 196,
+  "seconds": 22.51492620799945,
+  "reasoning_tokens": null,
+  "finish_reason": "length",
+  "provider": "Google",
+  "generation_id": "rai-1798127687-b9qJTDKs9z3jGUKmo6u8",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

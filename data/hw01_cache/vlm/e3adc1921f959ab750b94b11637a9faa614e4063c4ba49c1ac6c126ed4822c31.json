@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"На изображении представлена клавиша смыва для инсталляции унитаза (бренд Loranto), тогда как в названии и описании товара указана штанга-держатель для крепления стекла душевой кабины.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.07034617733,
+  "in_tok": 1501,
+  "out_tok": 188,
+  "seconds": 4.854741750001267,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127987-NjpUjM3SIsuvcd3iY57T",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"В поле 'Цвет' указано недопустимое значение 'Порнография', что является грубой ошибкой. Кроме того, на изображении игрушка голубого цвета, а не 'Порнография'.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06333564159,
+  "in_tok": 1419,
+  "out_tok": 158,
+  "seconds": 6.726682042000903,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127557-KroLpkoK1BBkBzuaOIA4",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

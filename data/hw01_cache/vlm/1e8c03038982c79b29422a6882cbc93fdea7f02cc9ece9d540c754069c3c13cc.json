@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"Цвет товара на изображении — черный, в то время как в характеристиках указан белый. Также тип товара (автодом/RV) не соответствует названию и марке автомобиля Mercedes-Benz.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06381728145,
+  "in_tok": 1431,
+  "out_tok": 159,
+  "seconds": 4.4701923329994315,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127500-MXD29z1eIIxMZHpBTOdo",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

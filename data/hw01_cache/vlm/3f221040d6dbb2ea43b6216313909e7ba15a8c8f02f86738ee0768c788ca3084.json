@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"На изображении обложка книги Лайзы Дженовой «Моя темная сторона», что не соответствует названию и автору в карточке товара («Дадзай Осаму. Избранные произведения»).\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06863368005,
+  "in_tok": 1467,
+  "out_tok": 183,
+  "seconds": 10.094620916999702,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127671-DlfobxXYw1SoKIs5wv3r",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

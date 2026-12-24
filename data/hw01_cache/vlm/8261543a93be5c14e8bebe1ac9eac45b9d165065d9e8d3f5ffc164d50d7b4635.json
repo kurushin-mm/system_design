@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"match\", \"reason\": \"Изображение соответствует названию и характеристикам: на картинке показан конструктор в виде свиньи («Пигги»), на упаковке и инфографике указано «288PCS», что совпадает с заявленным количеством деталей.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.07013211517000001,
+  "in_tok": 1457,
+  "out_tok": 194,
+  "seconds": 3.880850792000274,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127534-FquieDf9m5agzJct9Qtc",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

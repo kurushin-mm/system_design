@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"match\", \"reason\": \"На изображении представлены два рычага подвески, которые по своей форме и конструкции соответствуют типовым деталям подвески (нижние рычаги) для радиоуправляемых моделей масштаба 1/1",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06855340674,
+  "in_tok": 1386,
+  "out_tok": 196,
+  "seconds": 4.890122124999834,
+  "reasoning_tokens": null,
+  "finish_reason": "length",
+  "provider": "Google",
+  "generation_id": "rai-1798127495-TH0iEKZyY3rOsIPw2hwO",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

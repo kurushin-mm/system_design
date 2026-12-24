@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"На изображении указаны авторы «Т.М. НАЗАРОВА, И.М. ПУПЫШЕВ, В.В. ХАБЛОВ» и год издания «2017», в то время как в описании карточки указаны только два автора («Пупышев Илья Михайлович, Назарова Татьяна",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06935613984000001,
+  "in_tok": 1416,
+  "out_tok": 196,
+  "seconds": 4.089079457999105,
+  "reasoning_tokens": null,
+  "finish_reason": "length",
+  "provider": "Google",
+  "generation_id": "rai-1798127745-wQtsHCVX0PIqpjtjpl4U",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

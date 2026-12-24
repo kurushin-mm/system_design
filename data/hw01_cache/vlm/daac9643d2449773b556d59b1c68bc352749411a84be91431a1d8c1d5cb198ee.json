@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"match\", \"reason\": \"Изображение соответствует утюгу Philips 3000 Series (модель DST3030/70). Логотип Philips и серия 3000 четко видны на корпусе.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06539598988,
+  "in_tok": 1316,
+  "out_tok": 188,
+  "seconds": 7.891579917000854,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127440-ciLKzmPWgbTGbIatR2rq",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

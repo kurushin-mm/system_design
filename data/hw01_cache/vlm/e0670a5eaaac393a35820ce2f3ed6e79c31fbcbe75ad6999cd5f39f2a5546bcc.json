@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"На обложке книги указано издательство 'БОМБОРА', а в характеристиках 'Издательство: Не указано'. Также на обложке отсутствует автор 'Александрова А.', указанный в характеристиках.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06606493413,
+  "in_tok": 1419,
+  "out_tok": 175,
+  "seconds": 4.606176792000042,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127634-aJQfPXhqFyNavrtjWLrD",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

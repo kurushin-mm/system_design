@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"На изображении название бренда написано с ошибкой ('DAEWOC' вместо 'DAEWOO'), что указывает на несоответствие бренду, заявленному в карточке.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06255966626,
+  "in_tok": 1396,
+  "out_tok": 157,
+  "seconds": 6.241005249999944,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127456-AZuM0TLruyu5gcTEyDR7",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

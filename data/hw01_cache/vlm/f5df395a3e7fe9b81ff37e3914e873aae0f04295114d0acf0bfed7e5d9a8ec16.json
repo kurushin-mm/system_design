@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"match\", \"reason\": \"Визуальные характеристики товара (синие рельсы, желтый локомотив и вагоны со строительной техникой) соответствуют описанию товара. Заявленный цвет 'Синий' совпадает с цветом путей.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06804500911,
+  "in_tok": 1439,
+  "out_tok": 184,
+  "seconds": 4.746103249999578,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127505-2Ria1dBuwKfosDU5tU2u",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

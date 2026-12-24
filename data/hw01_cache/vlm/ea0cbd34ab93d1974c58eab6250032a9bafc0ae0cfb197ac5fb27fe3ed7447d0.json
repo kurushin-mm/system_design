@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"Название товара в карточке (CORALINO аэрозольная краска) не соответствует изображению, на котором представлена банка грунт-эмали бренда Malare. Также различаются цвет (сигнальный синий против графит) и тип упаковки (аэрозоль против банки).\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06705497162,
+  "in_tok": 1384,
+  "out_tok": 187,
+  "seconds": 6.8997727499991015,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127975-44R52QB3R6ewOnV7Luyn",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"На изображении представлена модель в джинсовой одежде, в то время как карточка товара соответствует смесителю для раковины.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06114150445000001,
+  "in_tok": 1343,
+  "out_tok": 157,
+  "seconds": 18.85578429099951,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127946-EyTJfT9F3jpIeuqIGWuW",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"mismatch\", \"reason\": \"Название в карточке («МЦХЕТ И ЕГО СОБОР СВЭТИ-ЦХОВЕЛИ») полностью не соответствует книге на изображении («Школьная математическая олимпиада. Задачи и решения», автор А.В. Шевкин).\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.07184461245,
+  "in_tok": 1533,
+  "out_tok": 192,
+  "seconds": 6.118068083000253,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127681-1u27aQoaCPjeAYpagfNa",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}

@@ -1,0 +1,13 @@
+{
+  "content": "{\"status\": \"match\", \"reason\": \"На обложке книги указаны автор (Лия Гераскина), название («В стране невыученных уроков») и серия («Школьная библиотека»), что полностью соответствует текстовому описанию товара.\"}",
+  "model": "google/gemini-3.1-flash-lite",
+  "cost": 0.06927586653,
+  "in_tok": 1557,
+  "out_tok": 172,
+  "seconds": 7.184438708000016,
+  "reasoning_tokens": null,
+  "finish_reason": "stop",
+  "provider": "Google",
+  "generation_id": "rai-1798127769-xIA9VaqOuKhJSTBR7Ll2",
+  "control_policy_sha256": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa"
+}
