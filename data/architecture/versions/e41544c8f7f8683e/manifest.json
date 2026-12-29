@@ -1,0 +1,11 @@
+{
+  "model_version": "google/gemini-3.1-flash-lite:3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa",
+  "review_seconds": 54,
+  "time_scale": 0.01,
+  "sha256": {
+    "policy.json": "3224ee83cb43bd73d2b1f8073e192ac5b74e341c9690f63bb046a9a84e9a84aa",
+    "replay.csv": "29127e66f41b4e32c3fc28c3eb39f5730ee5413d825ea8cc0040defde3cc5bc2",
+    "request_source.txt": "4efa246eb371ff88e6e6a878896d9558add77117c7c693cf52b488217e106648",
+    "worker_source.txt": "50fba94b164f7ab2265c2dc08eac236bfbc005d68858b889fd81c796bb7f436f"
+  }
+}

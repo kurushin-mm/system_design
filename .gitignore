@@ -1,2 +1,4 @@
 **/data/hw01_cache/ocr_*.json
 **/data/hw01_cache/clip_*.json
+*.sqlite-shm
+*.sqlite-wal

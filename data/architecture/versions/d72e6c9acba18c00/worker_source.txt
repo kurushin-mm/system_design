@@ -1,0 +1,228 @@
+def submit_card(seller_id, card_id, sample_sku, revision=1):
+    sample = replay_index.loc[sample_sku]
+
+    payload = {
+        "sample_sku": sample_sku,
+        "image_sha256": sample["image_sha256"]
+    }
+
+    payload_hash = hashlib.sha256(
+        json.dumps(payload, sort_keys=True).encode()
+    ).hexdigest()
+
+    key = (seller_id, card_id, revision)
+
+    with db:
+        db.execute("""
+            INSERT INTO cards VALUES (?, ?, ?, ?, ?)
+            ON CONFLICT(seller_id, card_id, revision)
+            DO NOTHING
+        """, (*key, sample_sku, payload_hash))
+
+        saved = db.execute("""
+            SELECT payload_hash FROM cards
+            WHERE seller_id = ? AND card_id = ?
+              AND revision = ?
+        """, key).fetchone()
+
+        if saved["payload_hash"] != payload_hash:
+            raise ValueError("Конфликт содержимого карточки")
+
+        db.execute("""
+            INSERT INTO tasks (
+                seller_id, card_id, revision,
+                version, received_at
+            )
+            VALUES (?, ?, ?, ?, ?)
+            ON CONFLICT(seller_id, card_id, revision, version)
+            DO NOTHING
+        """, (*key, MODEL_VERSION, time.time()))
+
+        task = db.execute("""
+            SELECT task_id FROM tasks
+            WHERE seller_id = ? AND card_id = ?
+              AND revision = ? AND version = ?
+        """, (*key, MODEL_VERSION)).fetchone()
+
+    return task["task_id"]
+
+
+def get_task(seller_id, task_id):
+    row = db.execute("""
+        SELECT * FROM tasks
+        WHERE seller_id = ? AND task_id = ?
+    """, (seller_id, task_id)).fetchone()
+
+    return dict(row) if row else None
+
+
+def parse_response(response):
+    try:
+        content = re.sub(
+            r"^```(?:json)?\s*|\s*```$",
+            "",
+            response.strip()
+        ).strip()
+
+        status = json.loads(content)["status"]
+
+        if status in ("match", "mismatch", "uncertain"):
+            return status
+
+    except (ValueError, KeyError, TypeError, AttributeError):
+        pass
+
+    return "invalid"
+
+
+def model_attempt(sample, task, fault=None):
+    remaining = DEADLINE_SECONDS - (
+        time.time() - task["received_at"]
+    ) / TIME_SCALE
+
+    # Оставляем время для ручной проверки
+    if remaining < API_TIMEOUT_SECONDS + REVIEW_SECONDS:
+        return "deadline_fallback", 0.0, 0.0
+
+    if fault is not None:
+        now = (
+            time.perf_counter() - fault["started"]
+        ) / TIME_SCALE
+
+        if now < fault["open_until"]:
+            return "circuit_open", 0.0, 0.0
+
+        if fault["start_sec"] <= now < fault["end_sec"]:
+            fault["open_until"] = (
+                now + API_TIMEOUT_SECONDS
+                + COOLDOWN_SECONDS
+            )
+
+            return (
+                "timeout",
+                API_TIMEOUT_SECONDS,
+                float(sample["cost"])
+            )
+
+        fault["open_until"] = 0
+
+    return (
+        parse_response(sample["response"]),
+        float(sample["seconds"]),
+        float(sample["cost"])
+    )
+
+
+def select_next_task(conn, queued, stage, discipline):
+    last_seller = None
+
+    if stage == "human" and discipline == "round_robin":
+        last = conn.execute("""
+            SELECT tasks.seller_id
+            FROM attempts JOIN tasks USING (task_id)
+            WHERE attempts.stage = 'human'
+            ORDER BY attempt_id DESC
+            LIMIT 1
+        """).fetchone()
+
+        if last is not None:
+            last_seller = last["seller_id"]
+
+    return conn.execute("""
+        SELECT tasks.*, cards.sample_sku
+        FROM tasks JOIN cards
+        USING (seller_id, card_id, revision)
+        WHERE tasks.status = ?
+        ORDER BY
+            CASE WHEN tasks.seller_id = ? THEN 1 ELSE 0 END,
+            received_at, task_id
+        LIMIT 1
+    """, (queued, last_seller)).fetchone()
+
+
+def process_one(conn, stage, discipline="fifo", fault=None):
+    queued, processing = {
+        "gemini": ("queued", "processing"),
+        "human": ("waiting_human", "human_processing")
+    }[stage]
+
+    with conn:
+        conn.execute("BEGIN IMMEDIATE")
+
+        task = select_next_task(conn, queued, stage, discipline)
+
+        if task is None:
+            return False
+
+        task_id = task["task_id"]
+
+        conn.execute("""
+            UPDATE tasks SET status = ?
+            WHERE task_id = ?
+        """, (processing, task_id))
+
+        attempt_id = conn.execute("""
+            INSERT INTO attempts (task_id, stage, started_at)
+            VALUES (?, ?, ?)
+        """, (task_id, stage, time.time())).lastrowid
+
+    sample = replay_index.loc[task["sample_sku"]]
+
+    if stage == "gemini":
+        model_status, seconds, cost = model_attempt(sample, task, fault)
+        decision = ("approve" if model_status == "match" else "human")
+
+    else:
+        model_status = None
+        seconds = REVIEW_SECONDS
+        cost = 3.5
+
+        decision = (
+            "needs_correction"
+            if sample["y_synthetic"]
+            else "approve"
+        )
+
+    time.sleep(seconds * TIME_SCALE)
+    finished_at = time.time()
+
+    with conn:
+        conn.execute("""
+            UPDATE attempts SET
+                finished_at = ?,
+                model_status = ?,
+                decision = ?,
+                replay_seconds = ?,
+                cost_rub = ?
+            WHERE attempt_id = ?
+        """, (
+            finished_at, model_status, decision,
+            seconds, cost, attempt_id
+        ))
+
+        if decision == "human":
+            conn.execute("""
+                UPDATE tasks SET status = 'waiting_human'
+                WHERE task_id = ?
+            """, (task_id,))
+
+        else:
+            conn.execute("""
+                INSERT INTO actions VALUES (?, ?, ?, ?, ?, ?)
+                ON CONFLICT(seller_id, card_id, revision)
+                DO NOTHING
+            """, (
+                task["seller_id"], task["card_id"],
+                task["revision"], task_id,
+                decision, finished_at
+            ))
+
+            conn.execute("""
+                UPDATE tasks SET
+                    status = 'done',
+                    result = ?,
+                    completed_at = ?
+                WHERE task_id = ?
+            """, (decision, finished_at, task_id))
+
+    return True

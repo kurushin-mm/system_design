@@ -1,0 +1,112 @@
+load_dotenv(Path("../../../../.secrets/.env"))
+KEY = os.getenv("ROUTERAI_API_KEY")
+URL = "https://routerai.ru/api/v1/chat/completions"
+MODEL = "openai/gpt-4o-mini"
+VLM_OPTIONS = {
+    MODEL: {"temperature": 0},
+    "openai/gpt-5.4-mini": {"reasoning": {"effort": "none"}},
+    "google/gemini-3.1-flash-lite": {"reasoning": {"effort": "minimal"}},
+}
+VLM_CACHE = CACHE / "vlm"
+VLM_CACHE.mkdir(exist_ok=True)
+
+SYSTEM = """
+Ты модератор карточек товаров маркетплейса.
+
+Проверь соответствие изображения текстовым данным товара:
+названию, категории, бренду, модели, цвету и визуально
+проверяемым характеристикам.
+
+Учитывай надписи на упаковке и инфографике.
+Не проверяй характеристики, которые невозможно определить визуально.
+Не придумывай отсутствующие детали.
+
+Допустимые статусы:
+- match: видимые данные соответствуют карточке;
+- mismatch: обнаружено явное противоречие;
+- uncertain: недостаточно информации для уверенного решения.
+
+Верни только JSON:
+{"status": "match", "reason": "краткое обоснование"}
+"""
+
+
+def image_uri(path):
+    with Image.open(path) as img:
+        buf = io.BytesIO()
+        img.convert("RGB").save(buf, format="JPEG", quality=90)
+    return "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode()
+
+
+def vlm_request_body(row, model):
+    fields = ["name", "category_path", "brand", "color", "Цвет", "attrs"]
+    product = {field: row[field] for field in fields if field in row.index}
+    messages = [
+        {"role": "system", "content": SYSTEM},
+        {"role": "user", "content": [
+            {"type": "text", "text": json.dumps(product, ensure_ascii=False, default=str)},
+            {"type": "image_url", "image_url": {"url": image_uri(row.image_path)}}
+        ]}
+    ]
+    return dict(model=model, messages=messages, max_tokens=200, **VLM_OPTIONS[model])
+
+
+def vlm_predict(row, model=MODEL, *, allow_api=False):
+    body = vlm_request_body(row, model)
+    key = hashlib.sha256(json.dumps(body, sort_keys=True).encode()).hexdigest()
+    path = VLM_CACHE / f"{key}.json"
+    if path.exists():
+        return json.loads(path.read_text(encoding="utf-8"))
+    if not allow_api:
+        raise RuntimeError(f"Нет ответа в кэше для {model}, SKU {row.sku}. Сетевой вызов выключен.")
+    if not KEY:
+        raise RuntimeError("Нет ROUTERAI_API_KEY")
+    start = time.perf_counter()
+    response = httpx.post(URL, headers={"Authorization": f"Bearer {KEY}"},
+                          json=body, timeout=120)
+    response.raise_for_status()
+    result = response.json()
+    usage = result.get("usage") or {}
+    choice = result["choices"][0]
+    record = dict(content=choice["message"].get("content"), model=result.get("model", model),
+                  cost=usage.get("cost"), in_tok=usage.get("prompt_tokens"),
+                  out_tok=usage.get("completion_tokens"), seconds=time.perf_counter()-start,
+                  reasoning_tokens=(usage.get("completion_tokens_details") or {}).get("reasoning_tokens"),
+                  finish_reason=choice.get("finish_reason"), provider=result.get("provider"),
+                  generation_id=response.headers.get("X-Generation-Id") or result.get("id"))
+    path.write_text(json.dumps(record, ensure_ascii=False), encoding="utf-8")
+    return record
+
+
+def vlm_predict_dataset(df, model=MODEL, *, allow_api=False):
+    rows = []
+    for _, row in tqdm(df.iterrows(), total=len(df), desc=model):
+        result = vlm_predict(row, model, allow_api=allow_api)
+        effort = VLM_OPTIONS[model].get("reasoning", {}).get("effort")
+        if effort == "none" and (result.get("reasoning_tokens") or 0) > 0:
+            raise ValueError(f"RouterAI вернул токены рассуждений для {model} с effort=none")
+        try:
+            content = result["content"].strip()
+            content = re.sub(r"^```(?:json)?\s*|\s*```$", "", content).strip()
+            status = json.loads(content)["status"]
+            if status not in ("match", "mismatch", "uncertain"):
+                status = "invalid"
+        except (ValueError, KeyError, TypeError, AttributeError):
+            status = "invalid"
+        if result.get("cost") is None:
+            raise ValueError("API не вернул usage.cost; нельзя оценить расходы. Ответ сохранён в кэше.")
+        cost = float(result["cost"])
+        if not np.isfinite(cost) or cost < 0:
+            raise ValueError("Некорректная стоимость API")
+        prediction = dict(sku=row.sku, status=status, review=int(status != "match"),
+                          seconds=result["seconds"], cost=cost, in_tok=result.get("in_tok"),
+                          out_tok=result.get("out_tok"), model=result.get("model"),
+                          content=result.get("content"))
+        if effort is not None:
+            prediction.update(
+                reasoning_effort=effort, reasoning_tokens=result.get("reasoning_tokens"),
+                finish_reason=result.get("finish_reason"), provider=result.get("provider"),
+                generation_id=result.get("generation_id"),
+            )
+        rows.append(prediction)
+    return pd.DataFrame(rows)
